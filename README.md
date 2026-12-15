@@ -1,2 +1,2 @@
 # figma-file
-this is a GitHub  project https://github.com/md-sharif-sheikh/figma-file.git
+this is a GitHub  project https://md-sharif-sheikh.github.io/figma-file/
